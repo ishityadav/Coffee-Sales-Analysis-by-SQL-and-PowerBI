@@ -130,17 +130,6 @@ A dedicated **report-page tooltip** invoked when hovering a date on the Page 1 c
 6. **Weekday sales dominate** (73%) — consistent with an office/commuter customer base; weekend-specific promotions could help close the gap.
 7. **Peak-hour patterns vary by day** — the hourly heatmap enables targeted staff scheduling rather than a flat staffing model.
 
----
-
-## 📁 Repository Structure
-
-```
-├── README.md
-├── Project_Methodology.md
-├── coffee.sql                          # Schema + exploratory SQL analysis
-├── Copy_of_Coffee_Shop_Sales.xlsx      # Raw transaction data
-└── Page2_Layout_and_Build_Guide.pdf    # Power BI build/wireframe reference
-```
 
 ---
 
