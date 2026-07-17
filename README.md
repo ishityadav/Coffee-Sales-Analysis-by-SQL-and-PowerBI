@@ -1,6 +1,8 @@
 <img width="400" height="200" alt="Screenshot 2026-07-16 at 7 16 45 PM" src="https://github.com/user-attachments/assets/c7c00967-c1ae-4c85-bcff-81652d0cf2d3" />
 <img width="400" height="200" alt="Screenshot 2026-07-16 at 7 17 22 PM" src="https://github.com/user-attachments/assets/fac78d2f-51ec-4aec-b06a-45feee3bf25f" />
 <img width="330" height="252" alt="Screenshot 2026-07-16 at 7 17 35 PM" src="https://github.com/user-attachments/assets/aad25623-3198-4a26-aa49-f9a6212d125e" />
+
+
 # ☕ Coffee Shop Sales Analysis — Power BI Dashboard
 
 An end-to-end sales analytics project built on transaction-level data from a multi-location coffee shop chain (Jan–Jun 2023). The project moves from raw relational data through SQL-based exploratory analysis to a fully interactive, three-page Power BI dashboard designed for business stakeholders.
